@@ -4,6 +4,8 @@ const nextConfig = {
   images: {
     unoptimized: true,
   },
+  basePath: '/birthday-surprise',
+  assetPrefix: '/birthday-surprise/',
 };
 
 export default nextConfig;
